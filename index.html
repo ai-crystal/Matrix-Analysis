@@ -98,13 +98,14 @@
                 if (seg === '..') { stack.pop(); }
                 else if (seg !== '.' && seg !== '') { stack.push(seg); }
               });
-              return stack.join('/');
+              return '/' + stack.join('/');
             }
+            // 项目页部署在 /<仓库名>/ 下，图片的相对路径要带上部署基路径，否则会 404
+            var base = location.pathname.replace(/[^\/]*$/, '').replace(/\/$/, '');
             document.querySelectorAll('.markdown-section img').forEach(function (img) {
               var src = img.getAttribute('src') || '';
-              if (!src || /^(https?:|data:)/.test(src)) { return; }
-              var rooted = src.charAt(0) === '/';
-              img.setAttribute('src', normalize(rooted ? '' : dir, rooted ? src.slice(1) : src));
+              if (!src || /^(https?:|\/|data:)/.test(src)) { return; }
+              img.setAttribute('src', base + normalize(dir, src));
             });
             if (window.renderMathInElement) {
               window.renderMathInElement(document.querySelector('.markdown-section'), {
