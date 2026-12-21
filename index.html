@@ -107,6 +107,13 @@
               if (!src || /^(https?:|\/|data:)/.test(src)) { return; }
               img.setAttribute('src', base + normalize(dir, src));
             });
+            // 正文里的 PDF 下载链接（分册首页的 ../../output/*.pdf）在项目页下会被 docsify 改成相对路径，
+            // 这里统一改回带部署基路径的绝对地址
+            document.querySelectorAll('.markdown-section a').forEach(function (a) {
+              var href = a.getAttribute('href') || '';
+              var mm = href.match(/(?:^|\/)output\/([^\/?#]+\.pdf)$/);
+              if (mm) { a.setAttribute('href', base + '/output/' + mm[1]); }
+            });
             if (window.renderMathInElement) {
               window.renderMathInElement(document.querySelector('.markdown-section'), {
                 delimiters: [
