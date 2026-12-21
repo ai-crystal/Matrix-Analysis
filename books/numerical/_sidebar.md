@@ -24,4 +24,4 @@
 - **附录**
   - [术语中英对照](/books/numerical/appendix/glossary.md)
 
-- [下载 PDF](/output/v6-numerical.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Matrix-Analysis/output/v6-numerical.pdf ':ignore')

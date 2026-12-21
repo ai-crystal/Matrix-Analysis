@@ -8,6 +8,8 @@
 
 作者：Dr. Dezeming　·　2026
 
+**在线阅读**：[在线阅读站](https://ai-crystal.github.io/Matrix-Analysis/)　·　**仓库**：[GitHub 仓库](https://github.com/ai-crystal/Matrix-Analysis)
+
 ## 分册
 
 | 册 | 书名 | 一句话 | 在线阅读 | PDF |

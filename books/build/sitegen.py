@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BOOKS = ROOT / "books"
-SITE = ""  # 建好 GitHub 仓库并开通 Pages 后填 https://<用户名>.github.io/<仓库名>
+SITE = "https://ai-crystal.github.io/Matrix-Analysis"
 
 CN = "零一二三四五六七八九十"
 

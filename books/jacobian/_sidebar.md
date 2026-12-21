@@ -24,4 +24,4 @@
 - **附录**
   - [术语中英对照](/books/jacobian/appendix/glossary.md)
 
-- [下载 PDF](/output/v4-jacobian.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Matrix-Analysis/output/v4-jacobian.pdf ':ignore')

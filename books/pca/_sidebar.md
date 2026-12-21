@@ -24,4 +24,4 @@
 - **附录**
   - [术语中英对照](/books/pca/appendix/glossary.md)
 
-- [下载 PDF](/output/v5-pca.pdf ':ignore')
+- [下载 PDF](https://ai-crystal.github.io/Matrix-Analysis/output/v5-pca.pdf ':ignore')
